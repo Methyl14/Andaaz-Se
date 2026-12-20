@@ -1,0 +1,5 @@
+My First AWS Project
+
+Hello AWS!
+This is my first file stored in Amazon S3.
+I'm learning cloud computing.
